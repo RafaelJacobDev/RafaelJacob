@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./octocat.png" alt="Banner" width="100%" />
+  <img src="./octocat.png" alt="Banner" width="40%" />
 </p>
 
 <h1 align="center">👋 Olá, eu sou o Rafael!</h1>
